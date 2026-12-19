@@ -41,6 +41,7 @@
 - [Portfolio V3](https://portfolio-v3-six-orcin.vercel.app/)
 - [Portfolio](https://portfolio-two-ruddy-23.vercel.app/)
 - [Mini Grocery POS](https://paed.vercel.app/)
+- [MotoRent](https://motorent-six.vercel.app/)
 - [Aether Gym Tracker](https://aethergym.vercel.app/)
 - [MyztBloom Portfolio](https://myztbloom-portfolio.vercel.app/)
 - [Petition Voting System](https://petition-system-in-school-nnoc.vercel.app/)
